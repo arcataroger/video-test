@@ -11,7 +11,7 @@ function App() {
   return (
     <>
       <h1>Dato Video Player Test</h1>
-      <VideoPlayer data={videoData} envKey={muxDataEnvKey} preload="auto"/>
+      <VideoPlayer data={videoData} envKey={muxDataEnvKey} disableTracking={false} preload="auto"/>
 
     </>
   )
